@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bona Amirath GARBA — Network & Cybersecurity</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Curseur personnalisé -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- FOND ANIMÉ : particules + orbes néon -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  <canvas id="particles"></canvas>
+
+  <!-- Contrôle audio -->
+  <button id="audio-toggle" title="Activer/Désactiver le son">🔊</button>
+  <audio id="bg-audio" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Panneau de personnalisation couleurs -->
+  <div id="color-panel">
+    <h3>🎨 Personnaliser</h3>
+    <label>Néon principal <input type="color" id="primary-color" value="#ff2e97"></label>
+    <label>Néon secondaire <input type="color" id="secondary-color" value="#9d4edd"></label>
+    <label>Accent <input type="color" id="accent-color" value="#00f5d4"></label>
+    <label>Fond <input type="color" id="bg-color" value="#0a0512"></label>
+    <button id="reset-colors">Réinitialiser</button>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-tag reveal">✦ PORTFOLIO ✦</p>
+      <h1 class="hero-name">
+        <span class="glitch" data-text="Bona Amirath">Bona Amirath</span>
+        <span class="hero-lastname">GARBA</span>
+      </h1>
+      <p class="hero-role">Network & Cybersecurity <span>|</span> IT Systems <span>|</span> Software Development</p>
+      <div class="hero-cta">
+        <a href="#about" class="btn-primary">Découvrir</a>
+        <a href="#contact" class="btn-secondary">Me contacter</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- À PROPOS -->
+  <section id="about" class="about">
+    <div class="section-header reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title">À PROPOS</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <div class="photo-frame">
+          <img src="photo.jpg" alt="Bona Amirath GARBA" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
+          <div class="photo-initials">BG</div>
+        </div>
+        <div class="photo-glow"></div>
+      </div>
+
+      <div class="about-text reveal">
+        <p class="about-intro">
+          Étudiante béninoise en <strong>3ᵉ année de Réseaux Informatiques, Mobilité et Sécurité (RMS)</strong> à Pigier Bénin, passionnée par les réseaux, la cybersécurité, l'administration système et le développement de solutions numériques.
+        </p>
+        <p>
+          Mon parcours : <strong>Baccalauréat série C</strong>, une première année d'ingénierie à l'<strong>EPAC</strong>, puis une spécialisation en cybersécurité. Une base scientifique et technique que je renforce chaque jour à travers mes projets.
+        </p>
+        <p>
+          Mon ambition : devenir une professionnelle capable de <strong>concevoir, administrer et sécuriser</strong> des infrastructures informatiques fiables et adaptées aux besoins des organisations.
+        </p>
+
+        <div class="quote reveal">
+          « Chaque projet est une opportunité d'apprendre, d'expérimenter et de progresser dans un domaine en constante évolution. »
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="certifications">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">CERTIFICATIONS</h2>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">🌐</div>
+        <h3>CCNA 1</h3>
+        <p>Cisco — Introduction aux réseaux</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🔀</div>
+        <h3>CCNA 2</h3>
+        <p>Cisco — Commutation, routage</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🛡️</div>
+        <h3>CyberOps</h3>
+        <p>Cisco — Opérations de cybersécurité</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🗣️</div>
+        <h3>TOEIC B1</h3>
+        <p>Anglais professionnel</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🤖</div>
+        <h3>Heure.IA</h3>
+        <p>Intelligence Artificielle heure.IA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="skills" class="skills">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">COMPÉTENCES</h2>
+    </div>
+
+    <div class="skills-categories">
+      <div class="skill-category reveal">
+        <h3>🌐 Réseaux & Sécurité</h3>
+        <div class="skill-tags">
+          <span>Cisco Packet Tracer</span>
+          <span>Routage & Commutation</span>
+          <span>Cybersécurité</span>
+          <span>Durcissement systèmes</span>
+          <span>Audit Linux</span>
+          <span>Frida (analyse mobile)</span>
+          <span>CI/CD</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3>💻 Systèmes</h3>
+        <div class="skill-tags">
+          <span>Linux</span>
+          <span>Windows</span>
+          <span>Administration système</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3>⚙️ Développement</h3>
+        <div class="skill-tags">
+          <span>Python</span>
+          <span>Java</span>
+          <span>JavaScript</span>
+          <span>C</span>
+          <span>C++</span>
+          <span>HTML / CSS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects" class="projects">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">PROJETS</h2>
+    </div>
+
+    <p class="projects-intro reveal">
+      Une sélection de projets académiques et personnels — de l'administration réseau à la cybersécurité, en passant par le développement d'applications.
+    </p>
+
+    <div class="projects-grid">
+      <div class="project-card tilt reveal">
+        <div class="project-icon">🌐</div>
+        <h3>Administration & configuration réseau</h3>
+        <p>Configuration d'équipements, routage, commutation et mise en œuvre de solutions réseau sur Cisco Packet Tracer.</p>
+        <span class="project-tag">Réseaux</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">🛡️</div>
+        <h3>Cybersécurité & durcissement</h3>
+        <p>Identification de vulnérabilités, sécurisation des systèmes et amélioration de leur protection.</p>
+        <span class="project-tag">Sécurité</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">🐧</div>
+        <h3>Audit des accès Linux</h3>
+        <p>Analyse des comptes utilisateurs, détection des comptes inactifs/orphelins et vérification des privilèges élevés.</p>
+        <span class="project-tag">Linux</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">📱</div>
+        <h3>Analyse de sécurité mobile — Frida</h3>
+        <p>Exploration de l'analyse dynamique d'applications mobiles dans un environnement de test.</p>
+        <span class="project-tag">Sécurité mobile</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">🔁</div>
+        <h3>Pipeline CI/CD</h3>
+        <p>Mise en pratique des principes d'intégration et de déploiement continus pour automatiser le cycle de développement.</p>
+        <span class="project-tag">DevOps</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">💊</div>
+        <h3>Application de gestion de pharmacie</h3>
+        <p>Application web avec espaces client, caissier et pharmacien pour faciliter la gestion d'une pharmacie.</p>
+        <span class="project-tag">Web</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">📚</div>
+        <h3>Bibliothèque connectée</h3>
+        <p>Solution numérique pour la gestion d'une bibliothèque et l'organisation de ses ressources.</p>
+        <span class="project-tag">Web</span>
+      </div>
+
+      <div class="project-card tilt reveal">
+        <div class="project-icon">💡</div>
+        <h3>Travaux pratiques — Développement</h3>
+        <p>Projets et exercices en programmation, développement web et conception d'applications.</p>
+        <span class="project-tag">Dev</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVALAB -->
+  <section id="novalab" class="novalab">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">NOVALAB</h2>
+    </div>
+
+    <div class="novalab-card reveal">
+      <div class="novalab-badge">✦ Initiative</div>
+      <h3>Expérience NovaLab</h3>
+      <p>
+        NovaLab est une initiative orientée vers les <strong>services informatiques, les réseaux, la cybersécurité, le développement logiciel et la communication digitale</strong>.
+      </p>
+      <p>
+        Cette expérience m'a permis de développer mon sens de l'organisation, ma créativité, ma communication et ma capacité à travailler sur des projets technologiques au sein d'une équipe.
+      </p>
+      <div class="novalab-tags">
+        <span>Réseaux</span>
+        <span>Cybersécurité</span>
+        <span>Développement</span>
+        <span>Communication digitale</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="section-header reveal">
+      <span class="section-num">06</span>
+      <h2 class="section-title">CONTACT</h2>
+    </div>
+
+    <div class="contact-content reveal">
+      <p class="contact-intro">
+        Une question, une opportunité, un projet à construire ensemble ?
+      </p>
+      <a href="mailto:garbaamirath08@gmail.com" class="magnetic-btn" data-magnetic>
+        ✉️ Envoie-moi un message
+      </a>
+      <div class="socials">
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">https://github.com/amirathgarba4-byte</a>
+        <a href="#" target="_blank">https://www.instagram.com/_garba_amirvth__?dmpr=dnNuaWU4czU2aTVk&utm_source=qr</a>
+      </div>
+      <p class="contact-location"> Bénin</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bona Amirath GARBA — Conçu avec des nuits de sommeil</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
